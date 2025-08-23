@@ -36,20 +36,15 @@ Curated list of awesome broadcasting tools, mostly open-source or very cost-effe
   - [ffmpeg](#ffmpeg)
   - [caspar-connection](#caspar-connection)
   - [NGINX RTMP Module](#nginx-rtmp-module)
-## Metadata Legend
-**Type Icons:**  
-- 🎛️ GUI → Graphical User Interface  
-- 💻 CLI → Command-Line Interface  
-- 🌐 Web → Web-based interface  
-**License Icons:**  
-- ✅ Free & Open Source → Free software with source code available  
-- 💰 Paid → Commercial / subscription software  
-**Platform Icons:**  
-- 🪟 Windows  
-- 🍎 macOS  
-- 🐧 Linux  
-- 📱 Mobile (iOS/Android)  
-- 🐳 Docker → Available as a Docker container
+## Legend
+| Type                               | License                                                         | Platform                                    |
+| ---------------------------------- | --------------------------------------------------------------- | ------------------------------------------- |
+| 🎛️ GUI → Graphical User Interface | ✅ Free & Open Source → Free software with source code available | 🪟 Windows                                  |
+| 💻 CLI → Command-Line Interface    | 💰 Paid → Commercial / subscription software                    | 🍎 macOS                                    |
+| 🌐 Web → Web-based interface       |                                                                 | 🐧 Linux                                    |
+|                                    |                                                                 | 📱 Mobile (iOS/Android)                     |
+|                                    |                                                                 | 🐳 Docker → Available as a Docker container |
+
 # Video Switching Software
 # OBS
 **Type:** 🎛️ GUI 
