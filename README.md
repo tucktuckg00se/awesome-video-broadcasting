@@ -182,7 +182,7 @@ Also useful for playout solutions. It doesn't have the best documentation.*
 **Docs:** https://www.gimp.org/docs/
 
 ## Inkscape
-*Free and open source [vector graphics editor](http://en.wikipedia.org/wiki/Comparison_of_vector_graphics_editors)*
+*Free and open source vector graphics editor.*
 
 **Type:** 🎛️ GUI 
 
