@@ -2,7 +2,7 @@
 Curated list of awesome broadcasting tools, mostly open-source or very cost-effective.
 - [Video Switchers](#video-switchers)
   - [OBS](#obs)
-  - [vMix ($)](#vmix-)
+  - [vMix](#vmix-)
   - [Owncast](#owncast)
 - [Live Streaming Encoders](#live-streaming-encoders)
   - [Datarhei Restreamer](#datarhei-restreamer)
@@ -15,7 +15,7 @@ Curated list of awesome broadcasting tools, mostly open-source or very cost-effe
 - [Video Editors](#video-editors)
   - [Blender](#blender-1)
   - [Kdenlive](#kdenlive)
-  - [Davinci Resolve ($)](#davinci-resolve-)
+  - [Davinci Resolve](#davinci-resolve-)
 - [Playout & Scheduling](#playout--scheduling)
   - [Nebula Broadcast](#nebula-broadcast)
   - [SuperConductor](#superconductor)
@@ -27,7 +27,7 @@ Curated list of awesome broadcasting tools, mostly open-source or very cost-effe
   - [MeTube](#metube)
 - [Audio Tools](#audio-tools)
   - [Audacity](#audacity)
-  - [Reaper ($)](#reaper-)
+  - [Reaper](#reaper-)
 - [Tools](#tools)
   - [VLC](#vlc)
   - [DVBInspector](#dvbinspector)
@@ -60,7 +60,7 @@ Curated list of awesome broadcasting tools, mostly open-source or very cost-effe
 
 **Docs:** https://obsproject.com/help
 
-## vMix ($)
+## vMix
 *Complete live video production and live streaming software solution*
 
 **Type:** 🎛️ GUI 
@@ -231,7 +231,7 @@ Also useful for playout solutions. It doesn't have the best documentation.*
 
 **Docs:** https://kdenlive.org/support/
 
-## Davinci Resolve ($)
+## Davinci Resolve
 *Davinci Resolve is a very powerful video editor. There are both free and paid versions. The paid version is a one-time fee with lifetime updates. Highly recommend this if you can afford it.*
 
 **Type:** 🎛️ GUI 
@@ -366,12 +366,12 @@ Also useful for playout solutions. It doesn't have the best documentation.*
 
 **Docs:** https://support.audacityteam.org/troubleshooting/missing-features#audacity-wiki
 
-## Reaper ($)
+## Reaper
 *Complete digital audio production application.*
 
 **Type:** 🎛️ GUI 
 
-**License:** ✅ Free & Open Source  
+**License:** 💰 Paid
 
 **Platforms:** 🪟 Windows 🍎 macOS  🐧 Linux  
 
