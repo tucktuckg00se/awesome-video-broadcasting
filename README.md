@@ -424,6 +424,19 @@ Also useful for playout solutions. It doesn't have the best documentation.*
 
 **Source:** https://github.com/futzu/threefive
 
+## ProTimer
+*Free, open-source stage / countdown timer for live production, with a transparent OBS overlay, phone remote, QR/public link and a backstage view.*
+
+**Type:** 🎛️ GUI 
+
+**License:** ✅ Free & Open Source  
+
+**Platforms:** 🪟 Windows 🍎 macOS  
+
+**Homepage:** https://srdjankotarlic.github.io/protimer/
+
+**Source:** https://github.com/srdjankotarlic/protimer
+
 # Libraries, APIs & Other Stuff
 
 ## ffmpeg
