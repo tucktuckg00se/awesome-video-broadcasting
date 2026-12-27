@@ -32,6 +32,7 @@ Curated list of awesome broadcasting tools, mostly open-source or very cost-effe
   - [VLC](#vlc)
   - [DVBInspector](#dvbinspector)
   - [threefive](#threefive)
+  - [VixWall NovaStar Port Calculator](#vixwall-novastar-port-calculator)
 - [Libraries, APIs & Other Stuff](#libraries-apis--other-stuff)
   - [ffmpeg](#ffmpeg)
   - [caspar-connection](#caspar-connection)
@@ -423,6 +424,17 @@ Also useful for playout solutions. It doesn't have the best documentation.*
 **Homepage:** https://git.futzu.com/
 
 **Source:** https://github.com/futzu/threefive
+
+## VixWall NovaStar Port Calculator
+*Free, no-login browser utility for broadcast and live-production LED technicians to calculate NovaStar 1G Ethernet RJ45 port loading (8-bit 60 Hz 650k px/port, 10-bit HDR 320k px/port, 120 Hz half-load, closed-loop 2x hot backup), Cat6 cascade limits (<80 m copper / CVT10 fiber >80 m), and VX400–MX40 Pro controller tiers with printable horizontal S-chain PDF.*
+
+**Type:** 🌐 Web
+
+**License:** Free (No Login)
+
+**Platforms:** 🌐 Web
+
+**Homepage:** https://vixwall.com/tools/novastar-port-calculator
 
 # Libraries, APIs & Other Stuff
 
